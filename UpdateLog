@@ -1,0 +1,21 @@
+# LEGACYBLOX - UPDATE LOG
+=======================
+
+Version 1.0.0 - December 18, 2026
+---------------------------------
+First release!
+
+NEW
+- Classic blue top bar with a tab-style menu (Home, Games, Catalog, Develop, Robux)
+- Gray page background with flat white panels
+- Squarer buttons and thumbnails
+- Cosmetic "Tix" badge in the header (decoration only, it can't be earned or spent)
+- Settings popup: turn the classic theme on or off, show or hide the Tix badge,
+  and change the badge text
+- Settings are saved in your browser and apply right away
+
+KNOWN ISSUES
+- Roblox changes its page layout often, so some parts of the page may not match
+  the classic look yet. Selector fixes are planned for future updates.
+
+Not affiliated with, endorsed by, or sponsored by Roblox Corporation.
