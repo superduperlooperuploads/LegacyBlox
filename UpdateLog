@@ -1,21 +1,27 @@
-# LEGACYBLOX - UPDATE LOG
-=======================
+## LegacyBlox v1.0.1 - New Layout Fix
 
-Version 1.0.0 - December 18, 2026
----------------------------------
-First release!
+Roblox changed its website layout (new left sidebar and top bar), which broke the look of v1.0.0. This update fixes that.
 
-NEW
-- Classic blue top bar with a tab-style menu (Home, Games, Catalog, Develop, Robux)
-- Gray page background with flat white panels
-- Squarer buttons and thumbnails
-- Cosmetic "Tix" badge in the header (decoration only, it can't be earned or spent)
-- Settings popup: turn the classic theme on or off, show or hide the Tix badge,
-  and change the badge text
-- Settings are saved in your browser and apply right away
+### What's fixed
+- The page no longer looks broken on Roblox's new layout
+- The top bar is now found automatically instead of relying on Roblox's class names, so small Roblox updates are much less likely to break it
+- Blue top bar with white text and icons, and a readable search box
+- Removed styling that turned parts of the page into white boxes
+- The cosmetic Tix badge now sits inside the top bar
 
-KNOWN ISSUES
-- Roblox changes its page layout often, so some parts of the page may not match
-  the classic look yet. Selector fixes are planned for future updates.
+### How to install
+1. Download **LegacyBlox_1.zip** below and unzip it.
+2. Open `chrome://extensions` (or `edge://extensions`) and turn on **Developer mode**.
+3. Click **Load unpacked** and select the unzipped folder.
+4. Open roblox.com and click the extension icon to change settings.
 
-Not affiliated with, endorsed by, or sponsored by Roblox Corporation.
+Updating from v1.0.0? Unzip over the old folder, click the reload icon on LegacyBlox in `chrome://extensions`, then refresh roblox.com.
+
+### Known issues
+- The left sidebar and page cards keep Roblox's modern style for now.
+- Roblox changes its layout often, so some parts may need adjusting after future updates.
+- This is a visual skin only. The original legacy site no longer exists, and the Tix badge is decoration that can't be earned or spent.
+
+See `Update Log.txt` for the full changelog.
+
+*Not affiliated with, endorsed by, or sponsored by Roblox Corporation.*
